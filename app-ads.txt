@@ -1,0 +1,3 @@
+# app-ads.txt da Ganver Apps
+# Adicionar abaixo a linha fornecida pelo AdMob, no formato:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
